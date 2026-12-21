@@ -35,7 +35,7 @@ const translations = {
         // ── About ──
         "about_eyebrow": "Nos centres",
         "about_title": "Un espace dédié à votre bien-être",
-        "about_p1": "Centre professionnel d'esthétique et de soins au laser aux Berges du Lac 1 à Tunis, avec un second centre à Swieqi, Malte. Notre espace allie expertise clinique et technologie actuelle.",
+        "about_p1": "Centre professionnel d'esthétique et de soins au laser aux Berges du Lac 1 à Tunis. Notre espace allie expertise clinique et technologie actuelle.",
         "about_p2": "Les soins sont réalisés avec <span class='text-ink font-medium'>CANDELA GentleYAG</span>, une technologie de référence en dermatologie esthétique, pour des résultats sûrs, visibles et durables.",
         "about_btn": "Découvrir nos services",
 
@@ -56,7 +56,7 @@ const translations = {
         "service_3_title": "Remise en tension cutanée",
         "service_3_desc": "Traitement du relâchement cutané du visage et du corps. Raffermit la peau, réduit la cellulite et lui rend son éclat naturel.",
         "service_4_title": "Traitement des taches brunes",
-        "service_4_desc": "Traitement des taches brunes et de l'hyperpigmentation du visage et du corps, avec un protocole adapté à votre type de peau après diagnostic.",
+        "service_4_desc": "Traitement des taches brunes et de l'hyperpigmentation du visage et du corps, avec un protocole adapté à votre type de peau après diagnostic.<br><br>Chaque protocole est unique, car chaque peau est différente.<br><br>En utilisant la gamme professionnelle PCA SKIN® et les technologies avancées de soins de la peau, chaque traitement est conçu autour d'un protocole sur mesure, élaboré au cas par cas après une consultation préalable et une évaluation complète de la peau.<br><br>Cette approche individualisée nous permet de sélectionner les produits et techniques les plus adaptés à votre peau, optimisant l'efficacité du traitement pour obtenir les meilleurs résultats.",
 
         // ── Solutions ──
         "solutions_eyebrow": "Traitements",

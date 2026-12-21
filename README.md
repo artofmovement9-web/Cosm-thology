@@ -79,8 +79,8 @@ Puis ouvrir `http://localhost:3000` dans votre navigateur.
 ## 📞 Contact
 
 - **Adresse** : Résidence Lac 2001, Berges du Lac 1, Tunis
-- **Téléphone** : +216 52 59 00 52
-- **WhatsApp** : +216 55 59 09 05
+- **Téléphone** : +356 7741 8079
+- **WhatsApp** : +356 7741 8079
 - **Email** : espacecosmetologie@gmail.com
 
 ## 📜 Licence

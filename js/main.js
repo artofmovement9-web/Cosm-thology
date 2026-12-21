@@ -65,13 +65,13 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.setAttribute('aria-pressed', active);
         });
 
-        // Location follows the language: English → Malta, French → Tunis
+        // Location follows the language: both English and French → Tunis
         document.querySelectorAll('[data-lang-only]').forEach(el => {
             el.hidden = el.getAttribute('data-lang-only') !== lang;
         });
 
         // WhatsApp follows the language too; concern rows pre-fill a message
-        const waNumber = { en: '35677418079', fr: '21655590905' }[lang];
+        const waNumber = { en: '35677418079', fr: '35677418079' }[lang];
         const waIntro = {
             en: "Hello, I'd like a consultation for: ",
             fr: 'Bonjour, je souhaite une consultation pour : '

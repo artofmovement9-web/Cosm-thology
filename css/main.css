@@ -14,6 +14,9 @@
     --plum: #6b2f47;
     --plum-dark: #56243a;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --ink-on-dark: #efe9de;
+    --ink-2-on-dark: #aaa398;
+    --ink-3-on-dark: #8a847a;
 }
 
 /* ── Type ── */
@@ -167,13 +170,13 @@
 }
 
 .icon-btn-dark {
-    color: #aaa398;
+    color: var(--ink-2-on-dark);
     border: 1px solid rgba(239, 233, 222, 0.1);
 }
 
 .icon-btn-dark:hover {
     background: #262421;
-    color: #efe9de;
+    color: var(--ink-on-dark);
 }
 
 /* ── Nav ── */
@@ -618,14 +621,14 @@
 .footer-title {
     font-size: 0.875rem;
     font-weight: 500;
-    color: #efe9de;
-    margin-bottom: 16px;
+    color: var(--ink-on-dark);
+    margin-bottom: 12px;
 }
 
 .footer-list {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 8px;
     font-size: 0.9375rem;
 }
 
@@ -640,7 +643,7 @@
 }
 
 .footer-link:hover {
-    color: #efe9de;
+    color: var(--ink-on-dark);
 }
 
 /* ── Language-only content ── */
