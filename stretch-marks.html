@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stretch marks — Mona Fazaa Cosmetology & Laser Care Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/images/yessss.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={theme:{extend:{colors:{paper:'#f7f4ee',card:'#fdfbf7',linen:'#efe9df',night:'#171412',ink:{DEFAULT:'#1f1b16',2:'#5e554a',3:'#7b7266'},plum:{DEFAULT:'#6b2f47',dark:'#56243a',soft:'#efe2e7'}},fontFamily:{serif:['Playfair Display','Georgia','serif'],sans:['Inter','system-ui','sans-serif']}}}};</script>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/concern.css">
+    <link rel="stylesheet" href="css/site-motion.css">
+</head>
+<body class="bg-paper text-ink font-sans antialiased overflow-x-hidden" data-title-en="Stretch marks — Mona Fazaa Cosmetology & Laser Care Center" data-title-fr="Vergetures — Mona Fazaa Cosmetology & Laser Care Center">
+
+    <svg width="0" height="0" class="absolute" aria-hidden="true">
+        <symbol id="leaf" viewBox="0 0 16 16">
+            <path d="M2.5 13.5C2.5 7.4 6.6 2.5 13.5 2.5c0 6.9-4.9 11-11 11Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M2.5 13.5 9 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </symbol>
+    </svg>
+
+    <header id="header" class="fixed top-0 left-0 w-full z-50 bg-paper/90 backdrop-blur-md border-b border-transparent">
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-12 flex items-center justify-between h-16 lg:h-20">
+            <a href="index.html#hero" class="flex items-center gap-3 rounded-lg focus-ring">
+                <svg class="w-5 h-5 text-plum" aria-hidden="true"><use href="#leaf" /></svg>
+                <span class="flex flex-col leading-none">
+                    <span class="font-serif text-xl text-ink">Mona Fazaa</span>
+                    <span class="text-xs text-ink-3 mt-1" data-i18n="nav_brand_subtitle">Aesthetic & laser care</span>
+                </span>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="index.html#about" class="nav-link" data-i18n="nav_about">About</a>
+                <a href="index.html#services" class="nav-link" data-i18n="nav_services">Services</a>
+                <a href="index.html#solutions" class="nav-link" aria-current="page" data-i18n="nav_solutions">Solutions</a>
+                <a href="index.html#results" class="nav-link" data-i18n="nav_results">Results</a>
+                <a href="index.html#reviews" class="nav-link" data-i18n="nav_reviews">Reviews</a>
+
+                <div class="flex items-center gap-1 border-l border-ink/10 pl-6">
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+                </div>
+
+                <a href="index.html#contact" class="btn btn-primary btn-sm" data-i18n="nav_book">Book a visit</a>
+            </nav>
+
+            <button id="hamburger" type="button" class="lg:hidden flex flex-col gap-[5px] p-2 rounded-lg focus-ring" aria-label="Menu">
+                <span class="bar block w-6 h-[1.5px] bg-ink"></span>
+                <span class="bar block w-6 h-[1.5px] bg-ink"></span>
+                <span class="bar block w-6 h-[1.5px] bg-ink"></span>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="lg:hidden hidden bg-paper border-t border-ink/[0.08]">
+            <div class="flex flex-col px-6 py-6 gap-1">
+                <a href="index.html#about" class="mobile-nav-link" data-i18n="nav_about">About</a>
+                <a href="index.html#services" class="mobile-nav-link" data-i18n="nav_services">Services</a>
+                <a href="index.html#solutions" class="mobile-nav-link" aria-current="page" data-i18n="nav_solutions">Solutions</a>
+                <a href="index.html#results" class="mobile-nav-link" data-i18n="nav_results">Results</a>
+                <a href="index.html#reviews" class="mobile-nav-link" data-i18n="nav_reviews">Reviews</a>
+
+                <div class="flex items-center gap-1 mt-4">
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+                </div>
+
+                <a href="index.html#contact" class="btn btn-primary mt-4" data-i18n="nav_book">Book a visit</a>
+                <div class="flex gap-6 mt-6 text-ink-3 text-lg">
+                    <a href="https://www.instagram.com/soins_cosmeto_laser_mona_fazaa" target="_blank" class="hover:text-ink transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/EspaceCosmetologieEtSoinsAuLaserMonaFazaa" target="_blank" class="hover:text-ink transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/35677418079" target="_blank" data-wa class="hover:text-ink transition-colors" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="pt-28 lg:pt-36 pb-16 lg:pb-20">
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+                <a href="javascript:history.back()" class="concern-back mb-10">
+                    <i class="fas fa-arrow-left text-xs" aria-hidden="true"></i>
+                    <span data-i18n="concern_back">Back</span>
+                </a>
+
+                <div class="grid lg:grid-cols-2 gap-10 lg:gap-20 items-start enter">
+                    <div>
+                        <p class="text-sm text-ink-2 mb-6 flex items-center gap-2">
+                            <svg class="w-4 h-4 text-plum" aria-hidden="true"><use href="#leaf" /></svg>
+                            <span data-i18n="c_sm_eyebrow">Skin renewal</span>
+                        </p>
+                        <h1 class="font-serif font-normal text-[2.5rem] leading-[1.08] sm:text-5xl lg:text-[3.5rem] tracking-[-0.02em] text-ink max-w-[16ch]" data-i18n="solution_4">Stretch marks</h1>
+                    </div>
+                    <div class="space-y-4 text-base leading-[1.75] text-ink-2 max-w-[36rem] lg:pt-6">
+                        <p data-i18n="c_sm_p1">For rough or uneven texture — professional skin-renewal treatments designed to refine the skin and improve overall skin quality in a safe, controlled way.</p>
+                        <p data-i18n="c_sm_p2">These services use the newest generation of resurfacing acids and advanced ingredient technologies to gently lift away surface buildup and stimulate healthier skin renewal on the treated area. Each protocol is selected and layered according to your skin condition.</p>
+                        <p data-i18n="c_sm_p3">Treatments are performed exclusively with professional-only systems restricted to licensed and certified practitioners, using controlled layers tailored case by case to minimize irritation and downtime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pb-20 lg:pb-28">
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+                <div class="bg-card rounded-2xl border border-ink/[0.08] p-8 lg:p-12 grid lg:grid-cols-[5fr_7fr] gap-8 lg:gap-16 items-start">
+                    <div>
+                        <h2 class="h3" data-i18n="concern_steps_title">How a session works</h2>
+                        <p class="text-[0.9375rem] text-ink-2 mt-3 leading-[1.7]" data-i18n="concern_session_intro">A typical session includes:</p>
+                    </div>
+                    <div>
+                        <ol class="protocol-list">
+                            <li class="protocol-row">
+                                <span class="protocol-num">01</span>
+                                <span class="protocol-text" data-i18n="step_peel_1">Professional consultation and skin assessment</span>
+                            </li>
+                            <li class="protocol-row">
+                                <span class="protocol-num">02</span>
+                                <span class="protocol-text" data-i18n="step_peel_2">Skin preparation and cleansing</span>
+                            </li>
+                            <li class="protocol-row">
+                                <span class="protocol-num">03</span>
+                                <span class="protocol-text" data-i18n="step_peel_3">Application of the resurfacing solutions in tailored layers</span>
+                            </li>
+                            <li class="protocol-row">
+                                <span class="protocol-num">04</span>
+                                <span class="protocol-text" data-i18n="step_peel_4">Finishing products to calm, protect, and support the skin</span>
+                            </li>
+                            <li class="protocol-row">
+                                <span class="protocol-num">05</span>
+                                <span class="protocol-text" data-i18n="step_peel_5">Personalized aftercare instructions</span>
+                            </li>
+                            <li class="protocol-row">
+                                <span class="protocol-num">06</span>
+                                <span class="protocol-text" data-i18n="step_peel_6">Professional counselling on skin care routine and product lines to use</span>
+                            </li>
+                        </ol>
+                        <div class="mt-6 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4 text-sm">
+                            <span class="font-medium text-ink shrink-0" data-i18n="concern_downtime_label">Downtime</span>
+                            <span class="text-ink-2" data-i18n="concern_downtime_value">None to mild flaking, depending on the chosen strength</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BEFORE & AFTER -->
+        <section id="results" class="py-24 lg:py-32 bg-night text-[#efe9de] overflow-hidden">
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-12 mb-10 lg:mb-12">
+                <h2 class="h2 mb-4" data-i18n="concern_before_after">Before & After</h2>
+                <p class="max-w-md leading-[1.7] text-[#bfb8ac]" data-i18n="results_desc">Photos from our own patients, before and after treatment.</p>
+            </div>
+
+            <div class="max-w-[1440px] mx-auto">
+                <div id="results-track" class="flex gap-6 overflow-x-auto px-[calc(50%-9rem)] md:px-[calc(50%-10rem)] py-6 snap-x snap-mandatory" tabindex="0" role="region" aria-label="Before and after results">
+                    <figure class="concern-plate snap-center w-72 md:w-80">
+                        <div class="concern-frame">
+                            <img src="assets/images/stretch marks1.jpeg" alt="Stretch marks before and after, abdomen 01" data-alt-fr="Vergetures, abdomen 01" class="w-full h-auto object-contain pointer-events-none select-none">
+                            <span class="ba-tag" data-i18n="results_before">Before</span>
+                            <span class="ba-tag ba-tag-after" data-i18n="results_after">After</span>
+                        </div>
+                        <figcaption class="concern-caption">
+                            <span data-i18n="concern_area_abdomen">Abdomen</span>
+                            <span class="concern-num">01</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="concern-plate snap-center w-72 md:w-80">
+                        <div class="concern-frame">
+                            <img src="assets/images/stretch marks2.jpeg" alt="Stretch marks before and after, chest 02" data-alt-fr="Vergetures, poitrine 02" class="w-full h-auto object-contain pointer-events-none select-none">
+                            <span class="ba-tag" data-i18n="results_before">Before</span>
+                            <span class="ba-tag ba-tag-after ba-tag-pos-b" data-i18n="results_after">After</span>
+                        </div>
+                        <figcaption class="concern-caption">
+                            <span data-i18n="concern_area_chest">Chest</span>
+                            <span class="concern-num">02</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-12 mt-8 flex items-center gap-4 sm:gap-6">
+                <div class="results-track" aria-hidden="true"><span id="resultsProgress" class="results-progress"></span></div>
+                <span id="resultsCount" class="text-sm text-[#bfb8ac] tabular-nums whitespace-nowrap">01 / 02</span>
+                <div class="flex gap-2">
+                    <button type="button" id="results-prev" class="icon-btn-dark concern-arrow" aria-label="Previous images">
+                        <i class="fas fa-arrow-left text-sm" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" id="results-next" class="icon-btn-dark concern-arrow" aria-label="Next images">
+                        <i class="fas fa-arrow-right text-sm" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="py-20 lg:py-28 text-center">
+            <div class="max-w-2xl mx-auto px-6">
+                <h2 class="h2 mb-4" data-i18n="cta_title">Every treatment starts with a diagnosis</h2>
+                <p class="body mb-10" data-i18n="cta_desc">Book a consultation and we plan the sessions for your skin.</p>
+                <div class="flex flex-wrap items-center justify-center gap-3">
+                    <a href="https://wa.me/35677418079" target="_blank" data-wa-concern class="btn btn-primary">
+                        <i class="fab fa-whatsapp text-base" aria-hidden="true"></i> <span data-i18n="cta_btn">Book on WhatsApp</span>
+                    </a>
+                    <a href="index.html#solutions" class="btn btn-secondary" data-i18n="concern_other">Other concerns</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-night text-[var(--ink-2-on-dark)]">
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-[5fr_7fr] gap-12 lg:gap-20 pt-16 lg:pt-20 pb-12 lg:pb-16">
+                <div>
+                    <a href="index.html#hero" class="inline-flex items-center gap-3 rounded-lg focus-ring">
+                        <svg class="w-6 h-6 text-[var(--ink-on-dark)]" aria-hidden="true"><use href="#leaf" /></svg>
+                        <span class="font-serif text-[1.75rem] leading-none text-[var(--ink-on-dark)]">Mona Fazaa</span>
+                    </a>
+                    <p class="text-[0.9375rem] leading-[1.7] mt-6 max-w-[22rem]" data-i18n="footer_desc">Laser hair removal, vein treatment and skin care, by appointment.</p>
+                    <p class="text-sm text-[#bfb8ac] mt-6 flex items-center gap-2">
+                        <i class="fas fa-location-dot text-sm w-5 h-5 inline-flex items-center justify-center" aria-hidden="true"></i>
+                        <span>Berges du Lac 1, Tunis</span>
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="footer-title" data-i18n="footer_nav_title">Navigation</h3>
+                        <ul class="footer-list">
+                            <li><a href="index.html#about" class="footer-link" data-i18n="nav_about">About</a></li>
+                            <li><a href="index.html#services" class="footer-link" data-i18n="nav_services">Services</a></li>
+                            <li><a href="index.html#solutions" class="footer-link" data-i18n="nav_solutions">Solutions</a></li>
+                            <li><a href="index.html#results" class="footer-link" data-i18n="nav_results">Results</a></li>
+                            <li><a href="index.html#reviews" class="footer-link" data-i18n="nav_reviews">Reviews</a></li>
+                            <li><a href="index.html#contact" class="footer-link" data-i18n="nav_contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="footer-title" data-i18n="footer_services_title">Our treatments</h3>
+                        <ul class="footer-list">
+                            <li><a href="laser-hair-removal.html" class="footer-link" data-i18n="solution_5">Laser hair removal</a></li>
+                            <li><a href="spider-vein-treatment.html" class="footer-link" data-i18n="solution_6">Spider vein laser treatment</a></li>
+                            <li><a href="pigmentation.html" class="footer-link" data-i18n="solution_2">Pigmentation</a></li>
+                            <li><a href="acne-and-acne-scars.html" class="footer-link" data-i18n="solution_1">Acne and acne scars</a></li>
+                            <li><a href="index.html#solutions" class="footer-link" data-i18n="footer_service_3">Facial care</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-6 py-6 border-t border-white/[0.08]">
+                <p class="text-sm text-[#bfb8ac]" data-i18n="footer_rights">&copy; 2026 Espace Mona Fazaa &middot; All rights reserved</p>
+                <div class="flex gap-2">
+                    <a href="https://www.instagram.com/soins_cosmeto_laser_mona_fazaa" target="_blank" class="icon-btn-dark" aria-label="Instagram"><i class="fab fa-instagram text-sm"></i></a>
+                    <a href="https://www.facebook.com/EspaceCosmetologieEtSoinsAuLaserMonaFazaa" target="_blank" class="icon-btn-dark" aria-label="Facebook"><i class="fab fa-facebook-f text-sm"></i></a>
+                    <a href="https://wa.me/35677418079" target="_blank" data-wa class="icon-btn-dark" aria-label="WhatsApp"><i class="fab fa-whatsapp text-sm"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/35677418079" target="_blank" data-wa aria-label="WhatsApp" class="press fixed bottom-6 right-6 w-14 h-14 bg-[#25d366] text-white rounded-full flex items-center justify-center text-2xl shadow-[0_8px_24px_rgba(31,27,22,0.16)] z-[9999] focus-ring">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="#top" id="scrollTop" class="fixed bottom-24 right-7 w-12 h-12 bg-card text-ink border border-ink/[0.08] rounded-full flex items-center justify-center text-xs shadow-[0_1px_2px_rgba(0,0,0,0.05)] hover:bg-linen z-[9998] opacity-0 invisible pointer-events-none focus-ring">
+        <span class="sr-only" data-i18n="scroll_top_label">Back to top</span>
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </a>
+
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/concern.js"></script>
+    <script src="js/site-motion.js"></script>
+</body>
+</html>

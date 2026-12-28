@@ -1,0 +1,170 @@
+/* ================================================
+   Concern / solution pages — shared styles
+   Uses tokens and patterns from main.css
+   ================================================ */
+
+/* Protocol list */
+.protocol-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.protocol-row {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--hairline);
+}
+
+.protocol-row:first-child {
+    border-top: 1px solid var(--hairline);
+}
+
+.protocol-num {
+    font-size: 0.875rem;
+    color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+}
+
+.protocol-text {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--ink);
+}
+
+/* Center-stage before & after carousel */
+#results-track {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+#results-track::-webkit-scrollbar {
+    display: none;
+}
+
+#results-track:focus-visible {
+    outline: 1px solid rgba(239, 233, 222, 0.35);
+    outline-offset: -6px;
+    border-radius: 12px;
+}
+
+.concern-plate {
+    flex-shrink: 0;
+    margin: 0;
+    transform: scale(0.9);
+    opacity: 0.45;
+    transition: transform 500ms var(--ease), opacity 500ms var(--ease);
+}
+
+.concern-plate.is-active {
+    transform: scale(1.04);
+    opacity: 1;
+}
+
+.concern-plate:not(.is-active) {
+    cursor: pointer;
+}
+
+.concern-frame {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #0f0e0c;
+    box-shadow: inset 0 0 0 1px rgba(239, 233, 222, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Badge position helpers (override main.css .ba-tag / .ba-tag-after offsets) */
+.concern-frame .ba-tag-pos-l {
+    left: 12px;
+}
+
+.concern-frame .ba-tag-pos-r {
+    left: calc(50% + 8px);
+}
+
+.concern-frame .ba-tag-pos-b {
+    top: calc(50% + 8px);
+    left: 12px;
+}
+
+/* Wide letterboxed panorama inside square frame (image band sits mid-frame) */
+.concern-frame .ba-tag-strip {
+    top: calc(50% - 34px);
+}
+
+.concern-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding-top: 12px;
+    font-size: 0.9375rem;
+    color: var(--ink-on-dark);
+}
+
+.concern-num {
+    font-size: 0.8125rem;
+    color: #bfb8ac;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+}
+
+/* Circular dark arrow buttons below gallery */
+.concern-arrow {
+    border-radius: 9999px;
+    color: #bfb8ac;
+    border-color: rgba(239, 233, 222, 0.22);
+}
+
+.concern-arrow:focus-visible {
+    outline: 2px solid #efe9de;
+    outline-offset: 2px;
+}
+
+.concern-arrow:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+.concern-arrow:disabled:hover {
+    background: transparent;
+    color: #bfb8ac;
+}
+
+/* Current section indicator in nav */
+.nav-link[aria-current="page"] {
+    color: var(--plum);
+}
+
+/* Back link */
+.concern-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+    color: var(--ink-2);
+    border-radius: 4px;
+    transition: color 160ms var(--ease);
+}
+
+.concern-back:hover {
+    color: var(--plum);
+}
+
+.concern-back:focus-visible {
+    outline: 2px solid var(--plum);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .concern-plate {
+        transition: none;
+    }
+}

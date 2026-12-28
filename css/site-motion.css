@@ -1,0 +1,64 @@
+/* =========================================================
+   Mona Fazaa — Site motion (spring enhancements)
+   Progressive enhancement: rules apply ONLY after js/site-motion.js
+   has initialized the matching controller and set inline state.
+   Without JS, every component keeps its original main.css behavior.
+   ========================================================= */
+
+/* ── 01 + 05 Button press & magnetic pull ──────────────────
+   Remove transform from CSS transition list so the spring engine
+   drives transform every frame with zero CSS-transition lag.
+   Color / hover transitions remain untouched. */
+html.sm-press-motion .btn {
+    transition: background-color 160ms var(--ease), border-color 160ms var(--ease), color 160ms var(--ease);
+}
+
+html.sm-press-motion .btn:active,
+html.sm-press-motion .press:active {
+    transform: none;
+}
+
+html.sm-press-motion .sm-animating {
+    will-change: transform;
+}
+
+/* ── 02 EN/FR gliding tab indicator ────────────────────── */
+.sm-lang-group {
+    position: relative;
+}
+
+.sm-lang-pill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 28px;
+    border-radius: 6px;
+    background-color: #efe2e7;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.sm-lang-group .lang-btn {
+    position: relative;
+    z-index: 1;
+    background-color: transparent;
+}
+
+.sm-lang-group .lang-btn.is-active {
+    background-color: transparent;
+}
+
+/* ── 07 Hamburger-to-X spring morph ────────────────────── */
+html.sm-burger-motion #hamburger .bar {
+    transition: none !important;
+    will-change: transform, opacity;
+}
+
+/* ── 09 Direction-aware review slides ──────────────────── */
+html.sm-review-motion .review-stage {
+    overflow: hidden;
+}
+
+html.sm-review-motion .review-slide {
+    transition: none !important;
+}

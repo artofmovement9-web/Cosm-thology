@@ -1,0 +1,14 @@
+# Environment / secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Local-only motion design playground (not part of the public site)
+motion-lab.html
+css/motion-lab.css
+js/motion-lab.js
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
