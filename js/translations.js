@@ -138,13 +138,12 @@ const translations = {
         "step_peel_4": "Soins de finition pour apaiser, protéger et soutenir la peau",
         "step_peel_5": "Conseils d'après-soin personnalisés",
         "step_peel_6": "Conseils professionnels sur la routine de soin et les gammes de produits à utiliser",
-        "concern_area_forehead": "Front",
-        "concern_area_nose": "Nez",
         "c_pig_eyebrow": "La solution Pigment Perfecting",
         "c_pig_p1": "Pour les taches brunes et les décolorations — corrige les irrégularités de pigmentation et révèle un teint plus uniforme et plus lumineux.",
         "c_pig_p2": "Les formules éclaircissantes utilisent des technologies modernes de correction pigmentaire pour cibler le teint irrégulier et l'hyperpigmentation. Chaque option est sélectionnée et appliquée en couches selon vos objectifs et l'état de votre peau, afin d'éliminer en douceur les impuretés de surface et de révéler un teint plus lumineux et plus uniforme.",
         "c_pig_p3": "Des formules équilibrées et éprouvées par la recherche sont associées et appliquées sur mesure, au cas par cas, pour maximiser les résultats tout en limitant les irritations ou le temps d'arrêt. Les résultats s'intensifient avec une série de séances.",
         "concern_area_chin": "Menton",
+        "concern_area_forehead": "Front",
         "c_anti_eyebrow": "La solution anti-âge",
         "c_anti_p1": "Pour les ridules et les premiers signes de l'âge — améliore la fermeté, réduit les ridules et redonne un aspect plus jeune à la peau.",
         "c_anti_p2": "Les formules régénérantes pour peaux matures ou déshydratées ciblent les premiers signes de l'âge et les ridules. Les soins sont appliqués en couches contrôlées, permettant une personnalisation précise selon la réaction de votre peau et vos objectifs afin de régénérer le teint et de favoriser des fonctions cutanées plus saines.",
@@ -178,6 +177,7 @@ const translations = {
         "c_rej_eyebrow": "La solution Radiance",
         "c_rej_p1": "Pour les teints ternes ou irréguliers — illumine et revitalise le teint pour un fini frais et lumineux.",
         "c_rej_p2": "Conçues pour les peaux ternes et fatiguées, les formules régénérantes et éclaircissantes renouvellent le teint et restaurent son éclat. Les mélanges régénérants soutiennent les peaux matures ou déshydratées, tandis que les technologies modernes de correction pigmentaire favorisent un teint plus lumineux et plus uniforme.",
-        "c_rej_p3": "Les acides de resurfaçage de nouvelle génération, combinés à des systèmes de diffusion avancés, pénètrent efficacement tout en restant doux pour la peau, pour une luminosité et une douceur visibles qui s'intensifient au fil des séances."
+        "c_rej_p3": "Les acides de resurfaçage de nouvelle génération, combinés à des systèmes de diffusion avancés, pénètrent efficacement tout en restant doux pour la peau, pour une luminosité et une douceur visibles qui s'intensifient au fil des séances.",
+        "concern_area_nose": "Nez"
     }
 };

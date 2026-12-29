@@ -99,23 +99,6 @@
     top: calc(50% - 34px);
 }
 
-.concern-caption {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    padding-top: 12px;
-    font-size: 0.9375rem;
-    color: var(--ink-on-dark);
-}
-
-.concern-num {
-    font-size: 0.8125rem;
-    color: #bfb8ac;
-    font-variant-numeric: tabular-nums;
-    flex-shrink: 0;
-}
-
 /* Circular dark arrow buttons below gallery */
 .concern-arrow {
     border-radius: 9999px;

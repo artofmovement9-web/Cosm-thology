@@ -80,8 +80,13 @@
     </header>
 
     <main id="top">
-        <section class="pt-28 lg:pt-36 pb-16 lg:pb-20">
-            <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <section class="relative overflow-hidden pt-28 lg:pt-36 pb-16 lg:pb-20" data-hero-cover>
+            <img src="assets/images/rejuvenation-hero-cover.webp" alt="" aria-hidden="true" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none">
+            <div data-hero-scrim="desk" class="absolute inset-0 pointer-events-none hidden md:block bg-gradient-to-r from-paper/95 via-paper/85 to-paper/45" aria-hidden="true"></div>
+            <div data-hero-scrim="mob" class="absolute inset-0 pointer-events-none md:hidden bg-paper/85" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 h-24 pointer-events-none bg-gradient-to-b from-paper/90 to-transparent" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 bottom-0 h-16 pointer-events-none bg-gradient-to-t from-paper to-transparent" aria-hidden="true"></div>
+            <div data-hero-inner class="relative max-w-[1280px] mx-auto px-6 lg:px-12">
                 <a href="javascript:history.back()" class="concern-back mb-10">
                     <i class="fas fa-arrow-left text-xs" aria-hidden="true"></i>
                     <span data-i18n="concern_back">Back</span>
@@ -147,7 +152,46 @@
             </div>
         </section>
 
-        <div class="max-w-[1280px] mx-auto px-6 lg:px-12"><div class="border-t border-ink/[0.08]"></div></div>
+        <!-- BEFORE & AFTER -->
+        <section id="results" class="py-24 lg:py-32 bg-night text-[#efe9de] overflow-hidden">
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-12 mb-10 lg:mb-12">
+                <h2 class="h2 mb-4" data-i18n="concern_before_after">Before & After</h2>
+                <p class="max-w-md leading-[1.7] text-[#bfb8ac]" data-i18n="results_desc">Photos from our own patients, before and after treatment.</p>
+            </div>
+
+            <div class="max-w-[1440px] mx-auto">
+                <div id="results-track" class="flex gap-6 overflow-x-auto px-[calc(50%-9rem)] md:px-[calc(50%-10rem)] py-6 snap-x snap-mandatory" tabindex="0" role="region" aria-label="Before and after results">
+                    <figure class="concern-plate snap-center w-72 md:w-80">
+                        <div class="concern-frame">
+                            <img src="assets/images/Clarity1.jpeg" alt="Rejuvenation and brightening before and after, nose 01" data-alt-fr="Rajeunissement et éclat, nez 01" class="w-full h-auto object-contain pointer-events-none select-none">
+                            <span class="ba-tag" data-i18n="results_before">Before</span>
+                            <span class="ba-tag ba-tag-after" data-i18n="results_after">After</span>
+                        </div>
+                    </figure>
+                    <figure class="concern-plate snap-center w-72 md:w-80">
+                        <div class="concern-frame">
+                            <img src="assets/images/Clarity2.jpeg" alt="Rejuvenation and brightening before and after, nose 02" data-alt-fr="Rajeunissement et éclat, nez 02" class="w-full h-auto object-contain pointer-events-none select-none">
+                            <span class="ba-tag" data-i18n="results_before">Before</span>
+                            <span class="ba-tag ba-tag-after" data-i18n="results_after">After</span>
+                        </div>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-12 mt-8 flex items-center gap-4 sm:gap-6">
+                <div class="results-track" aria-hidden="true"><span id="resultsProgress" class="results-progress"></span></div>
+                <span id="resultsCount" class="text-sm text-[#bfb8ac] tabular-nums whitespace-nowrap">01 / 02</span>
+                <div class="flex gap-2">
+                    <button type="button" id="results-prev" class="icon-btn-dark concern-arrow" aria-label="Previous images">
+                        <i class="fas fa-arrow-left text-sm" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" id="results-next" class="icon-btn-dark concern-arrow" aria-label="Next images">
+                        <i class="fas fa-arrow-right text-sm" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
 
         <section class="py-20 lg:py-28 text-center">
             <div class="max-w-2xl mx-auto px-6">

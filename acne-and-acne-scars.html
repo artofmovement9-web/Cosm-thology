@@ -80,8 +80,13 @@
     </header>
 
     <main id="top">
-        <section class="pt-28 lg:pt-36 pb-16 lg:pb-20">
-            <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <section class="relative overflow-hidden pt-28 lg:pt-36 pb-16 lg:pb-20" data-hero-cover>
+            <img src="assets/images/acne-hero-cover.webp" alt="" aria-hidden="true" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none">
+            <div data-hero-scrim="desk" class="absolute inset-0 pointer-events-none hidden md:block bg-gradient-to-r from-paper/95 via-paper/85 to-paper/45" aria-hidden="true"></div>
+            <div data-hero-scrim="mob" class="absolute inset-0 pointer-events-none md:hidden bg-paper/85" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 h-24 pointer-events-none bg-gradient-to-b from-paper/90 to-transparent" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 bottom-0 h-16 pointer-events-none bg-gradient-to-t from-paper to-transparent" aria-hidden="true"></div>
+            <div data-hero-inner class="relative max-w-[1280px] mx-auto px-6 lg:px-12">
                 <a href="javascript:history.back()" class="concern-back mb-10">
                     <i class="fas fa-arrow-left text-xs" aria-hidden="true"></i>
                     <span data-i18n="concern_back">Back</span>
@@ -162,10 +167,6 @@
                             <span class="ba-tag" data-i18n="results_before">Before</span>
                             <span class="ba-tag ba-tag-after ba-tag-pos-b" data-i18n="results_after">After</span>
                         </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="area_cheek">Cheek</span>
-                            <span class="concern-num">01</span>
-                        </figcaption>
                     </figure>
                     <figure class="concern-plate snap-center w-72 md:w-80">
                         <div class="concern-frame">
@@ -173,10 +174,6 @@
                             <span class="ba-tag" data-i18n="results_before">Before</span>
                             <span class="ba-tag ba-tag-after ba-tag-pos-b" data-i18n="results_after">After</span>
                         </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="area_cheek">Cheek</span>
-                            <span class="concern-num">02</span>
-                        </figcaption>
                     </figure>
                     <figure class="concern-plate snap-center w-72 md:w-80">
                         <div class="concern-frame">
@@ -184,10 +181,6 @@
                             <span class="ba-tag" data-i18n="results_before">Before</span>
                             <span class="ba-tag ba-tag-after ba-tag-pos-b" data-i18n="results_after">After</span>
                         </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="area_cheek">Cheek</span>
-                            <span class="concern-num">03</span>
-                        </figcaption>
                     </figure>
                     <figure class="concern-plate snap-center w-72 md:w-80">
                         <div class="concern-frame">
@@ -195,61 +188,13 @@
                             <span class="ba-tag" data-i18n="results_before">Before</span>
                             <span class="ba-tag ba-tag-after ba-tag-pos-b" data-i18n="results_after">After</span>
                         </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="area_cheek">Cheek</span>
-                            <span class="concern-num">04</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="concern-plate snap-center w-72 md:w-80">
-                        <div class="concern-frame">
-                            <img src="assets/images/ACNE5.jpeg" alt="Acne and acne scars before and after, forehead 05" data-alt-fr="Acné et cicatrices d'acné, front 05" class="w-full h-auto object-contain pointer-events-none select-none">
-                            <span class="ba-tag" data-i18n="results_before">Before</span>
-                            <span class="ba-tag ba-tag-after ba-tag-pos-b" data-i18n="results_after">After</span>
-                        </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="concern_area_forehead">Forehead</span>
-                            <span class="concern-num">05</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="concern-plate snap-center w-72 md:w-80">
-                        <div class="concern-frame">
-                            <img src="assets/images/ACNE6.jpeg" alt="Acne and acne scars before and after, cheek 06" data-alt-fr="Acné et cicatrices d'acné, joue 06" class="w-full h-auto object-contain pointer-events-none select-none">
-                            <span class="ba-tag" data-i18n="results_before">Before</span>
-                            <span class="ba-tag ba-tag-after ba-tag-pos-b" data-i18n="results_after">After</span>
-                        </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="area_cheek">Cheek</span>
-                            <span class="concern-num">06</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="concern-plate snap-center w-72 md:w-80">
-                        <div class="concern-frame">
-                            <img src="assets/images/Clarity1.jpeg" alt="Acne and acne scars before and after, nose 07" data-alt-fr="Acné et cicatrices d'acné, nez 07" class="w-full h-auto object-contain pointer-events-none select-none">
-                            <span class="ba-tag" data-i18n="results_before">Before</span>
-                            <span class="ba-tag ba-tag-after" data-i18n="results_after">After</span>
-                        </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="concern_area_nose">Nose</span>
-                            <span class="concern-num">07</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="concern-plate snap-center w-72 md:w-80">
-                        <div class="concern-frame">
-                            <img src="assets/images/Clarity2.jpeg" alt="Acne and acne scars before and after, nose 08" data-alt-fr="Acné et cicatrices d'acné, nez 08" class="w-full h-auto object-contain pointer-events-none select-none">
-                            <span class="ba-tag" data-i18n="results_before">Before</span>
-                            <span class="ba-tag ba-tag-after" data-i18n="results_after">After</span>
-                        </div>
-                        <figcaption class="concern-caption">
-                            <span data-i18n="concern_area_nose">Nose</span>
-                            <span class="concern-num">08</span>
-                        </figcaption>
                     </figure>
                 </div>
             </div>
 
             <div class="max-w-[1280px] mx-auto px-6 lg:px-12 mt-8 flex items-center gap-4 sm:gap-6">
                 <div class="results-track" aria-hidden="true"><span id="resultsProgress" class="results-progress"></span></div>
-                <span id="resultsCount" class="text-sm text-[#bfb8ac] tabular-nums whitespace-nowrap">01 / 08</span>
+                <span id="resultsCount" class="text-sm text-[#bfb8ac] tabular-nums whitespace-nowrap">01 / 04</span>
                 <div class="flex gap-2">
                     <button type="button" id="results-prev" class="icon-btn-dark concern-arrow" aria-label="Previous images">
                         <i class="fas fa-arrow-left text-sm" aria-hidden="true"></i>
